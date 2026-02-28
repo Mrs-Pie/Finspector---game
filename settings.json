@@ -1,0 +1,7 @@
+{
+   // "python-envs.defaultEnvManager": "ms-python.python:system"
+    "terminal.integrated.env.windows": {
+    "PATH": "C:\\Users\\robor\\AppData\\Local\\Programs\\Python\\Python312;C:\\Users\\robor\\AppData\\Local\\Programs\\Python\\Python312\\Scripts;%PATH%"
+},
+"python-envs.defaultEnvManager": "ms-python.python:system"
+}
